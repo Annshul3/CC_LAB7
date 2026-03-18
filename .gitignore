@@ -1,0 +1,6 @@
+my_block_data/
+*.db
+*.jpg
+*.png
+.env
+__pycache__/
